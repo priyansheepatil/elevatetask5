@@ -1,0 +1,2 @@
+I performed data analysis on a sales dataset using Python and Pandas. The goal was to explore and visualize sales information. 
+I loaded the sales.csv file using Pandas, viewed its structure, and applied key data operations such as groupby() and sum() to calculate total sales across different categories. I analyzed sales by Product, Region, and Customer Type, and visualized the results using Matplotlib bar charts.
